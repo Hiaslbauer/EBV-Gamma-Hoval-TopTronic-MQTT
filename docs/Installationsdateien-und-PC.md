@@ -4,7 +4,7 @@ Ist die Heizungssoftware bereits installiert, mit dem Erstzugang auf Seite 6 for
 
 ## Firmware-Datei entpacken
 
-Die Firmware-Datei unter [Releases](https://github.com/Hiaslbauer/Heizung-Hoval-233B/releases/latest) herunterladen. Für die Erstinstallation die **BIN-Datei** verwenden. Sie enthält das Betriebssystem, die Heizungssoftware und die erforderlichen Grundeinstellungen.
+Die Firmware-Datei unter [Releases](https://github.com/Hiaslbauer/EBV-Gamma-Hoval-TopTronic-MQTT/releases/latest) herunterladen. Für die Erstinstallation die **BIN-Datei** verwenden. Sie enthält das Betriebssystem, die Heizungssoftware und die erforderlichen Grundeinstellungen.
 
 Firmware-Datei für GL-MT300N-V2 (Version V0.9.0):
 
