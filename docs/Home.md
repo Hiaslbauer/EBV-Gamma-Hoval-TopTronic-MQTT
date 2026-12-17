@@ -2,7 +2,7 @@
 
 Unabhängige Heizungssoftware von **Thomas Temmel**, kompatibel mit Hoval TopTronic 233B / Gamma / RS-10. Kein offizielles Hoval-Produkt.
 
-> **Hoval 233B · Softwareversion V0.9.1**
+> **Hoval 233B · Softwareversion V0.9.2**
 > 
 > Für GL.iNet GL-MT300N-V2 (Mango). Diese Anleitung beschreibt Hardwareanschluss, Firmware-Installation und Inbetriebnahme. Die Bedienung der Heizungsparameter ist nicht Bestandteil dieses Handbuchs.
 

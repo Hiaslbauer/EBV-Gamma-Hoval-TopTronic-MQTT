@@ -1,6 +1,6 @@
 # Heizungsparameter
 
-Die Heizungssoftware stellt **70 Parameter** bereit: 17 in der Hausebene, 36 in der Fachmannebene und 17 in der OEM-Ebene. Die Übersicht zeigt Bezeichnungen, Einstellbereiche und Beschreibungen der Softwareversion V0.9.1.
+Die Heizungssoftware stellt **70 Parameter** bereit: 17 in der Hausebene, 36 in der Fachmannebene und 17 in der OEM-Ebene. Die Übersicht zeigt Bezeichnungen, Einstellbereiche und Beschreibungen der Softwareversion V0.9.2.
 
 Die tatsächlich verwendeten Einstellungen hängen von Reglerausführung und Anlage ab. Es werden hier keine aktuellen Anlagenwerte angezeigt. Fachmann- und OEM-Einstellungen sind für die fachkundige Einrichtung bestimmt. Eine Einstellung wird erst nach Rückmeldung des Reglers als übernommen angezeigt; nicht jeder Parameter wurde an jeder Reglerausführung praktisch geprüft.
 

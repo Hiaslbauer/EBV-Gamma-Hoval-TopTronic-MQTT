@@ -11,7 +11,7 @@
 
 ## Geltungsbereich
 
-Dieses Handbuch gilt für Softwareversion **V0.9.1** auf dem GL-MT300N-V2. Screenshots zeigen beispielhafte Einstellungen. Gerätenamen, Netzwerkadressen im Heimnetz und die Heizkreiskonfiguration können abweichen.
+Dieses Handbuch gilt für Softwareversion **V0.9.2** auf dem GL-MT300N-V2. Screenshots zeigen beispielhafte Einstellungen. Gerätenamen, Netzwerkadressen im Heimnetz und die Heizkreiskonfiguration können abweichen.
 
 Nach der Einrichtung eine neue Sicherung erstellen und geschützt aufbewahren. Vollständige Sicherungen enthalten Zugangsdaten und gerätespezifische Schlüssel. Sie sind für die eigene Wiederherstellung bestimmt und vor einer Weitergabe gesondert zu prüfen.
 
