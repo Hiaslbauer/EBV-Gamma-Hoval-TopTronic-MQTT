@@ -24,4 +24,22 @@ Die Firmware enthält UART1-Unterstützung und den Busdienst. Der Router nimmt m
 
 Eine erfolgreiche Netzwerkeinrichtung bestätigt noch keine funktionsfähige Heizungsanbindung. Den Anschluss erst nach erfolgreicher Prüfung der Buskommunikation als betriebsbereit bewerten.
 
+## Kontrolle im Serial Log
+
+Unter **Heizung → Serial Log** zeigt das Gateway, ob der Bus sauber läuft. Die Bilder zeigen eine Anlage mit Regler (10), Gateway (21) und RS-10 (22).
+
+![Abb. 6: Serial Log oben – Schnittstelle und Tabelle „Geräte am Bus“.](bilder/serial-log-geraete-am-bus.jpg)
+
+- **UART1 / RS485:** „Empfang aktiv“, steigende Zähler und **CRC-Fehler 0** bedeuten, dass die Busleitung richtig angeschlossen ist.
+- **Geräte am Bus:** Jedes Gerät mit Adresse, Antwortzeit, Senderecht, Busbelegung, Abstand je Byte und Wiederholung ohne Antwort. Regler, Gateway und gegebenenfalls RS-10 sollten mit „zuletzt aktiv vor wenigen Sekunden“ erscheinen. Fehlt ein Gerät, das vorhanden sein sollte, Anschluss und Adresse prüfen.
+
+![Abb. 7: Serial Log Mitte – Bus-Diagnose und Zeiten des Gateways.](bilder/serial-log-zeiten-gateway.jpg)
+
+- **Bus-Diagnose:** ✓ heißt, das Gateway antwortet mit genug Reserve vor dem nächsten Aufruf des Reglers. ⚠ weist auf eine knappe oder zu späte Antwort hin. „Antworten beim Regler angekommen“ sollte fast alle Antworten zählen.
+- **Zeiten des Gateways:** Die Werkseinstellung passt zur originalen RS-10 und muss normalerweise nicht geändert werden. Ist eine RS-10 am Bus, schlägt die Seite passende Werte vor. **Empfehlung eintragen** bzw. **Empfehlung Suchlauf eintragen** übernimmt sie, **Speichern** aktiviert sie, **Werkseinstellung** setzt alles zurück.
+
+![Abb. 8: Serial Log unten – empfangene Busdaten.](bilder/serial-log-busdaten.jpg)
+
+- **Empfangene Busdaten:** Live-Ansicht aller Telegramme. „FRAME CRC OK“ steht für ein gültiges Telegramm. Für die Fehlersuche **Busprotokoll herunterladen** und die Datei weitergeben.
+
 [Projektstartseite](../README.md) · [Installationsübersicht](Home.md)
