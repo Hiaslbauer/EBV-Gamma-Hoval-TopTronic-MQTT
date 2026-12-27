@@ -6,9 +6,9 @@ Ist die Heizungssoftware bereits installiert, mit dem Erstzugang auf Seite 6 for
 
 Die Firmware-Datei unter [Releases](https://github.com/Hiaslbauer/EBV-Gamma-Hoval-TopTronic-MQTT/releases/latest) herunterladen. Für die Erstinstallation die **BIN-Datei** verwenden. Sie enthält das Betriebssystem, die Heizungssoftware und die erforderlichen Grundeinstellungen.
 
-Firmware-Datei für GL-MT300N-V2 (Version V0.9.3):
+Firmware-Datei für GL-MT300N-V2 (Version V0.9.4):
 
-Hoval233B-V0.9.3-glinet-gl-mt300n-v2-komplettabbild.bin
+Hoval233B-V0.9.4-glinet-gl-mt300n-v2-komplettabbild.bin
 
 ## PC nur für das Flashen vorbereiten
 
@@ -22,6 +22,6 @@ Hoval233B-V0.9.3-glinet-gl-mt300n-v2-komplettabbild.bin
 
 Die vollständige BIN hat 16.449.536 Bytes. Optional kann die Prüfsumme über PowerShell mit **Get-FileHash** und dem Dateipfad geprüft und mit der SHA-256 aus der Release-Beschreibung verglichen werden:
 
-`11ba28acffbe2dce45d16d358f7ac5fbbc30aac09e52706dadb8d2594c5a606a`
+`c33402f979bc35c36557792938674a4194c6296bb14a3c7a67750fbcdaef7c81`
 
 [Projektstartseite](../README.md) · [Installationsübersicht](Home.md)

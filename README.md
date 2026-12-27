@@ -8,10 +8,10 @@ Für die **EbV-GAMMA-Reglerfamilie**: EBV Gamma 2B / 23B / 233B, auch als **Hova
 
 Lokale Weboberfläche und mobile Ansicht auf dem GL.iNet Mango GL-MT300N-V2, mit direkter UART-/RS485-Anbindung. Mit MQTT für ioBroker und Home Assistant.
 
-**Version V0.9.3** · Thomas Temmel
+**Version V0.9.4** · Thomas Temmel
 
 > [!NOTE]
-> **Firmware-Download:** [Komplettabbild V0.9.3 für GL.iNet GL-MT300N-V2](https://github.com/Hiaslbauer/EBV-Gamma-Hoval-TopTronic-MQTT/releases/latest) unter „Releases“. Einspielen laut [Installationsanleitung](docs/Firmware-installieren.md).
+> **Firmware-Download:** [Komplettabbild V0.9.4 für GL.iNet GL-MT300N-V2](https://github.com/Hiaslbauer/EBV-Gamma-Hoval-TopTronic-MQTT/releases/latest) unter „Releases“. Einspielen laut [Installationsanleitung](docs/Firmware-installieren.md). Wer V0.9.3 schon hat, nimmt die [Update-Datei](docs/Update-einspielen.md), dabei bleiben die Einstellungen erhalten.
 > Unabhängiges Projekt, kein offizielles Hoval-Produkt.
 
 > [!WARNING]
@@ -26,7 +26,8 @@ Lokale Weboberfläche und mobile Ansicht auf dem GL.iNet Mango GL-MT300N-V2, mit
 
 ## Funktionen
 
-- Übersicht über Temperaturen, Brenner, Pumpen und Heizkreise.
+- Übersicht über Temperaturen, Brenner oder Wärmepumpe, Pumpen und Heizkreise.
+- Reglertyp wählbar: Hoval TopTronic 233B oder Gamma 23B.
 - Raum- und Warmwasser-Sollwerte sowie Heizungsparameter und Zeitprogramme.
 - Anzeige von Zentralregler-Störungen und Brennerüberwachung.
 - Mobile Ansicht für Smartphone und Home-Bildschirm.
